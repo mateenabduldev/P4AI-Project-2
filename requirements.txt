@@ -1,0 +1,10 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
+kagglehub[pandas-datasets]
+python-dotenv
+fastapi
+uvicorn
+pydantic

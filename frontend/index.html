@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stroke Risk Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Stroke Risk Predictor</h1>
+      <p class="subtitle">scikit-learn Pipeline served via FastAPI</p>
+
+      <div class="samples">
+        <button type="button" id="lowBtn" class="chip">Low Risk Sample</button>
+        <button type="button" id="highBtn" class="chip">High Risk Sample</button>
+        <button type="button" id="missingBmiBtn" class="chip">Missing BMI Test</button>
+      </div>
+
+      <form id="predictForm">
+        <div class="grid">
+          <label>
+            Gender
+            <select id="gender" required>
+              <option value="Female">Female</option>
+              <option value="Male">Male</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+
+          <label>
+            Age
+            <input type="number" id="age" min="0" max="120" step="0.1" value="45" required>
+          </label>
+
+          <label>
+            Hypertension
+            <select id="hypertension" required>
+              <option value="0">No</option>
+              <option value="1">Yes</option>
+            </select>
+          </label>
+
+          <label>
+            Heart Disease
+            <select id="heart_disease" required>
+              <option value="0">No</option>
+              <option value="1">Yes</option>
+            </select>
+          </label>
+
+          <label>
+            Ever Married
+            <select id="ever_married" required>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </label>
+
+          <label>
+            Work Type
+            <select id="work_type" required>
+              <option value="Private">Private</option>
+              <option value="Self-employed">Self-employed</option>
+              <option value="Govt_job">Govt_job</option>
+              <option value="children">children</option>
+              <option value="Never_worked">Never_worked</option>
+            </select>
+          </label>
+
+          <label>
+            Residence Type
+            <select id="Residence_type" required>
+              <option value="Urban">Urban</option>
+              <option value="Rural">Rural</option>
+            </select>
+          </label>
+
+          <label>
+            Avg Glucose Level
+            <input type="number" id="avg_glucose_level" min="1" step="0.1" value="95" required>
+          </label>
+
+          <label>
+            BMI (optional)
+            <input type="number" id="bmi" min="1" step="0.1" placeholder="Leave blank to impute">
+          </label>
+
+          <label>
+            Smoking Status
+            <select id="smoking_status" required>
+              <option value="never smoked">never smoked</option>
+              <option value="formerly smoked">formerly smoked</option>
+              <option value="smokes">smokes</option>
+              <option value="Unknown">Unknown</option>
+            </select>
+          </label>
+        </div>
+
+        <button type="submit" id="submitBtn" class="submit">Predict Risk</button>
+      </form>
+
+      <div id="errorBox" class="error hidden"></div>
+
+      <div id="resultBox" class="result hidden">
+        <div class="result-top">
+          <span id="riskLabel" class="badge"></span>
+          <span id="riskProb" class="prob"></span>
+        </div>
+        <div class="bar">
+          <div id="barFill" class="bar-fill"></div>
+        </div>
+        <p id="bmiNote" class="note"></p>
+      </div>
+
+      <p class="disclaimer">Educational ML demo trained on Kaggle data. Not medical advice.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
