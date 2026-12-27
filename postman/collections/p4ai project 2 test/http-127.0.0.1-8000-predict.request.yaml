@@ -1,0 +1,31 @@
+$kind: http-request
+name: http://127.0.0.1:8000/predict
+description: ""
+url: http://127.0.0.1:8000/predict
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"gender\": \"Male\",\r
+
+    \  \"age\": 72,\r
+
+    \  \"hypertension\": 1,\r
+
+    \  \"heart_disease\": 1,\r
+
+    \  \"ever_married\": \"Yes\",\r
+
+    \  \"work_type\": \"Private\",\r
+
+    \  \"Residence_type\": \"Urban\",\r
+
+    \  \"avg_glucose_level\": 225.4,\r
+
+    \  \"bmi\": null,\r
+
+    \  \"smoking_status\": \"formerly smoked\"\r
+
+    }"
+order: 1000

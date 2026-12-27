@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import kagglehub
 import pandas as pd
@@ -7,6 +8,8 @@ from kagglehub import KaggleDatasetAdapter
 root = Path(__file__).resolve().parent.parent
 load_dotenv(root / ".env")
 
+dataset_handle = os.environ["KAGGLE_DATASET"]
+dataset_file = os.environ["KAGGLE_FILE"]
 csv_path = root / "data" / "stroke.csv"
 
 if csv_path.exists():
@@ -14,8 +17,8 @@ if csv_path.exists():
 else:
     stroke = kagglehub.dataset_load(
         KaggleDatasetAdapter.PANDAS,
-        "fedesoriano/stroke-prediction-dataset",
-        "healthcare-dataset-stroke-data.csv",
+        dataset_handle,
+        dataset_file,
     )
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     stroke.to_csv(csv_path, index=False)
