@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 from kagglehub import KaggleDatasetAdapter
 
 root = Path(__file__).resolve().parent.parent
-load_dotenv(root / ".env")
+load_dotenv(dotenv_path=root / ".env", override=True)
 
 dataset_handle = os.environ["KAGGLE_DATASET"]
 dataset_file = os.environ["KAGGLE_FILE"]
