@@ -189,3 +189,7 @@ This project is an academic coursework submission for **Programming for Artifici
 
 **Abd Ul Mateen** ([@mateenabduldev](https://github.com/mateenabduldev))  
 BS Artificial Intelligence — University of Engineering and Technology (UET), Lahore
+
+**Tuba Mubashar** ([@tubamubashar87-rgb](https://github.com/tubamubashar87-rgb))  
+BS Artificial Intelligence — University of Engineering and Technology (UET), Lahore
+
