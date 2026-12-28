@@ -195,3 +195,5 @@ BS Artificial Intelligence — University of Engineering and Technology (UET), L
 **Ukasha Abdullah** ([@ukashaAbdullah]https://github.com/ukashaAbdullah)  
 BS Artificial Intelligence — University of Engineering and Technology (UET), Lahore
 
+**Syed Jazim Hussain** ([@JazimHusain](https://github.com/JazimHusain))  
+BS Artificial Intelligence, University of Engineering and Technology (UET), Lahore
