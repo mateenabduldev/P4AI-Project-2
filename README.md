@@ -192,7 +192,8 @@ BS Artificial Intelligence — University of Engineering and Technology (UET), L
 
 **Tuba Mubashar** ([@tubamubashar87-rgb](https://github.com/tubamubashar87-rgb))  
 BS Artificial Intelligence — University of Engineering and Technology (UET), Lahore
-**Ukasha Abdullah** ([@ukashaAbdullah]https://github.com/ukashaAbdullah)  
+
+**Ukasha Abdullah** ([@ukashaAbdullah] (https://github.com/ukashaAbdullah)  
 BS Artificial Intelligence — University of Engineering and Technology (UET), Lahore
 
 **Syed Jazim Hussain** ([@JazimHusain](https://github.com/JazimHusain))  
